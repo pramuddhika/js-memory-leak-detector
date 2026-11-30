@@ -42,7 +42,7 @@
     "type": "git",
     "url": "https://github.com/pramuddhika/js-memory-leak-detector.git"
   },
-  "homepage": "https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/",
+  "homepage": "https://js-memory-leak-detector-docs.pramuddhika.com/",
   "bugs": {
     "url": "https://github.com/pramuddhika/js-memory-leak-detector/issues"
   }

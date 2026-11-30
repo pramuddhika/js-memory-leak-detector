@@ -5,8 +5,8 @@
 
 <div align="center">
 
-[![Documentation](https://img.shields.io/badge/Documentation-Visit%20Official%20Docs-007acc?style=for-the-badge&logo=googledocs&logoColor=white)](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)
-[![Config Builder](https://img.shields.io/badge/Config%20Builder-Interactive%20Tool-2ea44f?style=for-the-badge&logo=codewars&logoColor=white)](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/#/config-builder)
+[![Documentation](https://img.shields.io/badge/Documentation-Visit%20Official%20Docs-007acc?style=for-the-badge&logo=googledocs&logoColor=white)](https://js-memory-leak-detector-docs.pramuddhika.com/)
+[![Config Builder](https://img.shields.io/badge/Config%20Builder-Interactive%20Tool-2ea44f?style=for-the-badge&logo=codewars&logoColor=white)](https://js-memory-leak-detector-docs.pramuddhika.com/#/config-builder)
 [![npm version](https://img.shields.io/npm/v/js-memory-leak-detector?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/js-memory-leak-detector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -17,16 +17,16 @@
 ## 🌐 Official Web Documentation & Interactive Portal
 
 > 📢 **Complete documentation, in-depth architectural guides, and interactive tools are available on our official website:**  
-> 👉 **[Visit the Official Documentation Portal →](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)**
+> 👉 **[Visit the Official Documentation Portal →](https://js-memory-leak-detector-docs.pramuddhika.com/)**
 
 All comprehensive guides, API references, framework integrations, and diagnostic workflows are hosted in the web documentation:
 
 | Resource | Direct Link | Description |
 | :--- | :--- | :--- |
-| 📖 **Complete Documentation** | **[Documentation Hub](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)** | Full documentation covering all features, concepts, and diagnostics. |
-| ⚡ **Interactive Config Builder** | **[Open Config Builder](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/#/config-builder)** | Visually generate, test, and copy ready-to-use configuration code. |
-| ⚛️ **React Canary & Patterns** | **[React Integration Guide](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)** | Retained component trees, stale closures, and `AbortController` teardown. |
-| 🔬 **Chrome DevTools Guide** | **[DevTools Profiling Guide](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)** | 3-snapshot heap profiling workflow, detached DOM nodes, and CI assertions. |
+| 📖 **Complete Documentation** | **[Documentation Hub](https://js-memory-leak-detector-docs.pramuddhika.com/)** | Full documentation covering all features, concepts, and diagnostics. |
+| ⚡ **Interactive Config Builder** | **[Open Config Builder](https://js-memory-leak-detector-docs.pramuddhika.com/#/config-builder)** | Visually generate, test, and copy ready-to-use configuration code. |
+| ⚛️ **React Canary & Patterns** | **[React Integration Guide](https://js-memory-leak-detector-docs.pramuddhika.com/#/react-canary)** | Retained component trees, stale closures, and `AbortController` teardown. |
+| 🔬 **Chrome DevTools Guide** | **[DevTools Profiling Guide](https://js-memory-leak-detector-docs.pramuddhika.com/#/devtools-guide)** | 3-snapshot heap profiling workflow, detached DOM nodes, and CI assertions. |
 
 ---
 
@@ -63,7 +63,7 @@ detector.stop();
 ```
 
 > 🛠️ **Want an easy setup without writing boilerplate by hand?**  
-> Use the **[Interactive Configuration Builder](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/#/config-builder)** to configure your thresholds and copy customized code in one click!
+> Use the **[Interactive Configuration Builder](https://js-memory-leak-detector-docs.pramuddhika.com/#/config-builder)** to configure your thresholds and copy customized code in one click!
 
 ---
 
@@ -80,7 +80,7 @@ detector.stop();
 
 ## ⚙️ Configuration Reference
 
-Use the **[Interactive Config Builder](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/#/config-builder)** to generate your config visually.
+Use the **[Interactive Config Builder](https://js-memory-leak-detector-docs.pramuddhika.com/#/config-builder)** to generate your config visually.
 
 | Option | Type | Default | Description |
 | :--- | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ Use the **[Interactive Config Builder](https://js-memory-leak-detector-docs-pram
 | `onLeak` | `(suspect: LeakSuspect) => void` | `noop` | Callback triggered when a leak suspect is identified. |
 | `onReport` | `(report: MemoryLeakReport) => void` | `noop` | Periodic full memory report callback. |
 
-*For complete API signatures and advanced settings, see the **[Official Documentation](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)**.*
+*For complete API signatures and advanced settings, see the **[Official Documentation](https://js-memory-leak-detector-docs.pramuddhika.com/)**.*
 
 ---
 
@@ -119,7 +119,7 @@ export function UserDashboardModal({ userId }: { userId: string }) {
 }
 ```
 
-*For comprehensive React teardown patterns and `AbortController` recipes, check the **[React Guide on the Documentation Portal](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)**.*
+*For comprehensive React teardown patterns and `AbortController` recipes, check the **[React Guide on the Documentation Portal](https://js-memory-leak-detector-docs.pramuddhika.com/)**.*
 
 ---
 
@@ -134,14 +134,14 @@ Detectors provide early development warnings; **Chrome DevTools Memory Profiling
 5. **Snapshot 3 (Teardown)**: Take the third heap snapshot.
 6. **Compare**: Switch view from **Summary** to **Comparison** and compare **Snapshot 3 against Snapshot 1**. Sort by `# Delta` or `Size Delta` to inspect retained objects.
 
-*Read the step-by-step walkthrough and CI automation guide with Memlab in the **[Official DevTools Documentation](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)**.*
+*Read the step-by-step walkthrough and CI automation guide with Memlab in the **[Official DevTools Documentation](https://js-memory-leak-detector-docs.pramuddhika.com/#/devtools-guide)**.*
 
 ---
 
 ## 🔗 Useful Links
 
-- 📖 **Official Documentation**: [https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/)
-- ⚙️ **Interactive Config Builder**: [https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/#/config-builder](https://js-memory-leak-detector-docs-pramuddhikas-projects.vercel.app/#/config-builder)
+- 📖 **Official Documentation**: [https://js-memory-leak-detector-docs.pramuddhika.com/](https://js-memory-leak-detector-docs.pramuddhika.com/)
+- ⚙️ **Interactive Config Builder**: [https://js-memory-leak-detector-docs.pramuddhika.com/#/config-builder](https://js-memory-leak-detector-docs.pramuddhika.com/#/config-builder)
 - 📦 **NPM Registry**: [https://www.npmjs.com/package/js-memory-leak-detector](https://www.npmjs.com/package/js-memory-leak-detector)
 - 🐛 **Issue Tracker**: [GitHub Issues](https://github.com/pramuddhika/js-memory-leak-detector/issues)
 
